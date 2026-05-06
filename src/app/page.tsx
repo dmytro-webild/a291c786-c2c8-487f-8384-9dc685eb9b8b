@@ -137,11 +137,11 @@ export default function LandingPage() {
       useInvertedBackground={false}
       features={[
         {
-          title: "Project Edit 01",          description: "Highlights reel from my recent work.",          imageSrc: "http://img.b2bpic.net/free-photo/spectrum-flashes-coloured-light_23-2151792369.jpg?_wi=2"},
+          title: "Project Edit 01",          description: "Highlights reel from my recent work.",          videoSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DLVLSwB1oryQnkufUvgzFW2pGm/uploaded-1778062007796-xjqtnjf0.mp4"},
         {
-          title: "Project Edit 02",          description: "Brand storytelling for corporate clients.",          imageSrc: "http://img.b2bpic.net/free-photo/strips-unrolled-film_23-2147852282.jpg?_wi=2"},
+          title: "Project Edit 02",          description: "Brand storytelling for corporate clients.",          videoSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DLVLSwB1oryQnkufUvgzFW2pGm/uploaded-1778062022336-3adwqnct.mp4"},
         {
-          title: "Project Edit 03",          description: "Social media growth content highlights.",          imageSrc: "http://img.b2bpic.net/free-photo/young-team-coworkers-working-project_273609-16175.jpg?_wi=2"}
+          title: "Project Edit 03",          description: "Social media growth content highlights.",          videoSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DLVLSwB1oryQnkufUvgzFW2pGm/uploaded-1778062046602-t4lklh8n.mp4"}
       ]}
       title="My Featured Edits"
       description="Browse some of my favorite video editing projects."
