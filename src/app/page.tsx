@@ -65,7 +65,7 @@ export default function LandingPage() {
           handle: "@sarah_brand",
           testimonial: "Transformed our social engagement overnight. Incredible eye for detail.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/3d-plexus-background-with-connecting-lines-dots-network-communications_1048-12336.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/3d-plexus-background-with-connecting-lines-dots-network-communications_1048-12336.jpg?_wi=1",
           imageAlt: "abstract tech digital background",
         },
         {
@@ -73,7 +73,7 @@ export default function LandingPage() {
           handle: "@mark_tech",
           testimonial: "Fast, professional, and understood our algorithm needs perfectly.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/scenes-young-vlogger-using-modern-technology-record-his-lifestyle-subscribers_482257-24890.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/scenes-young-vlogger-using-modern-technology-record-his-lifestyle-subscribers_482257-24890.jpg?_wi=1",
           imageAlt: "abstract tech digital background",
         },
         {
@@ -81,7 +81,7 @@ export default function LandingPage() {
           handle: "@lara_growth",
           testimonial: "The best editor I've worked with. Professionalism at its peak.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/spectrum-flashes-coloured-light_23-2151792369.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/spectrum-flashes-coloured-light_23-2151792369.jpg?_wi=1",
           imageAlt: "abstract tech digital background",
         },
         {
@@ -89,7 +89,7 @@ export default function LandingPage() {
           handle: "@james_creative",
           testimonial: "My YouTube channel growth has been insane since I hired them.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/strips-unrolled-film_23-2147852282.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/strips-unrolled-film_23-2147852282.jpg?_wi=1",
           imageAlt: "abstract tech digital background",
         },
         {
@@ -97,7 +97,7 @@ export default function LandingPage() {
           handle: "@elena_prod",
           testimonial: "Seamless communication and delivery. Highly recommended.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/young-team-coworkers-working-project_273609-16175.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/young-team-coworkers-working-project_273609-16175.jpg?_wi=1",
           imageAlt: "abstract tech digital background",
         },
       ]}
@@ -111,7 +111,7 @@ export default function LandingPage() {
           href: "#contact",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/3d-plexus-background-with-connecting-lines-dots-network-communications_1048-12336.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/3d-plexus-background-with-connecting-lines-dots-network-communications_1048-12336.jpg?_wi=2"
       mediaAnimation="blur-reveal"
       avatars={[
         {
@@ -186,7 +186,7 @@ export default function LandingPage() {
           description: "Clear communication and fast turnaround to keep your content calendar steady.",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/scenes-young-vlogger-using-modern-technology-record-his-lifestyle-subscribers_482257-24890.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/scenes-young-vlogger-using-modern-technology-record-his-lifestyle-subscribers_482257-24890.jpg?_wi=2"
       mediaAnimation="blur-reveal"
     />
   </div>
@@ -201,17 +201,17 @@ export default function LandingPage() {
         {
           title: "Social Media Promos",
           description: "Short-form content designed to grab attention in seconds.",
-          imageSrc: "http://img.b2bpic.net/free-photo/spectrum-flashes-coloured-light_23-2151792369.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/spectrum-flashes-coloured-light_23-2151792369.jpg?_wi=2",
         },
         {
           title: "Cinematic Brand Reels",
           description: "Full-production quality stories that reflect brand excellence.",
-          imageSrc: "http://img.b2bpic.net/free-photo/strips-unrolled-film_23-2147852282.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/strips-unrolled-film_23-2147852282.jpg?_wi=2",
         },
         {
           title: "Performance Analytics",
           description: "Edits that translate audience interest into measurable growth.",
-          imageSrc: "http://img.b2bpic.net/free-photo/young-team-coworkers-working-project_273609-16175.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/young-team-coworkers-working-project_273609-16175.jpg?_wi=2",
         },
       ]}
       title="Core Editing Services"
