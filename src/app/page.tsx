@@ -199,7 +199,7 @@ export default function LandingPage() {
       useInvertedBackground={false}
       features={[
         {
-          title: "Social Media Promos",
+          title: "Social Media Edits",
           description: "Short-form content designed to grab attention in seconds.",
           imageSrc: "http://img.b2bpic.net/free-photo/spectrum-flashes-coloured-light_23-2151792369.jpg?_wi=2",
         },
@@ -209,7 +209,7 @@ export default function LandingPage() {
           imageSrc: "http://img.b2bpic.net/free-photo/strips-unrolled-film_23-2147852282.jpg?_wi=2",
         },
         {
-          title: "Performance Analytics",
+          title: "",
           description: "Edits that translate audience interest into measurable growth.",
           imageSrc: "http://img.b2bpic.net/free-photo/young-team-coworkers-working-project_273609-16175.jpg?_wi=2",
         },
@@ -227,14 +227,14 @@ export default function LandingPage() {
       metrics={[
         {
           id: "1",
-          value: "1.2M+",
+          value: "500K+",
           title: "Views Generated",
           description: "Across client platforms.",
           imageSrc: "http://img.b2bpic.net/free-photo/light-tunnel-background_53876-88807.jpg",
         },
         {
           id: "2",
-          value: "500+",
+          value: "50+",
           title: "Videos Edited",
           description: "Diverse production formats.",
           imageSrc: "http://img.b2bpic.net/free-photo/young-filmmakers-editing-film-content_482257-121431.jpg",
@@ -257,7 +257,7 @@ export default function LandingPage() {
       useInvertedBackground={false}
       testimonial="Working with them was the best decision for our brand. The edits are not just videos, they are experiences."
       rating={5}
-      author="Marcus Thorne, Marketing Director"
+      author="Sanjay Kumar, Marketing Director"
       avatars={[
         {
           src: "http://img.b2bpic.net/free-photo/portrait-young-business-man-posing-with-crossed-arms_23-2149206526.jpg",
